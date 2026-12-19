@@ -1,10 +1,10 @@
-# TaskFlow
+# День 2. Контракты и интерфейсы
 
-- [Материалы 1–10](materials/)
-- [Python](python_app/)
-- [C++](cpp_app/)
-- [Итоговая сборка](reference/TaskFlow_Polnaya_Sborka_Koda.pdf)
+[Задание](../02_TaskFlow/materials/02_Kontrakty_i_Interfeysy/Praktika_Den_2_Kontrakty_i_Interfeysy.pdf) · [Спецификация](docs/contracts_spec.md)
 
-Команды из консоли обрабатывает менеджер задач. Валидатор проверяет название и приоритет. Для сохранения задач версия на Python использует JSON, версия на C++ — CSV.
+Проверка из папки DAY 2
 
-В исходном analytics.py не импортированы List и Task. Из-за этого на Python 3.12 программа не запускается. Код оставлен как в сборке.
+    python -m mypy --strict python_app
+    python python_app/check.py
+    g++ -std=c++17 -Wall -Wextra -Icpp_app/include cpp_app/check.cpp -o check
+    ./check
